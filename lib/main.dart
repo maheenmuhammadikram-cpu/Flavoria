@@ -3,11 +3,15 @@ import 'package:flutter/material.dart';
 
 import 'screens/welcome_screen.dart';
 import 'theme_manager.dart';
+import 'service/notification_service.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await ThemeManager.instance.loadTheme();
+
+  // Initialize local notifications
+  await NotificationService.initialize();
 
   runApp(const FlavoriaApp());
 }

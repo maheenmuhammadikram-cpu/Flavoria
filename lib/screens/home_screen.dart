@@ -6,6 +6,8 @@ import 'profile_screen.dart';
 import '../cart_manager.dart';
 import '../favorites_manager.dart';
 import 'cart_screen.dart';
+import 'api_demo_screen.dart';
+import 'permission_demo_screen.dart';
 
 const Color burgundy = Color(0xFF651D32);
 const Color gold = Color(0xFFD6A65D);
@@ -278,6 +280,52 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ),
         actions: [
+          TextButton.icon(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const ApiDemoScreen(),
+                ),
+              );
+            },
+            icon: const Icon(
+              Icons.cloud_download_outlined,
+              color: burgundy,
+            ),
+            label: const Text(
+              'API TEST',
+              style: TextStyle(
+                color: burgundy,
+                fontWeight: FontWeight.bold,
+                fontSize: 11,
+              ),
+            ),
+          ),
+
+          TextButton.icon(
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const PermissionDemoScreen(),
+                ),
+              );
+            },
+            icon: const Icon(
+              Icons.security_outlined,
+              color: burgundy,
+            ),
+            label: const Text(
+              'PERMISSIONS',
+              style: TextStyle(
+                color: burgundy,
+                fontWeight: FontWeight.bold,
+                fontSize: 10,
+              ),
+            ),
+          ),
+
           Padding(
             padding: const EdgeInsets.only(right: 16),
             child: AnimatedBuilder(
@@ -357,7 +405,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     const SizedBox(height: 25),
 
                     Container(
-                      height: 175,
+                      height: 200,
                       width: double.infinity,
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(22),
@@ -390,7 +438,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               'Where Every Bite Becomes a Masterpiece.',
                               style: TextStyle(
                                 color: Colors.white,
-                                fontSize: 25,
+                                fontSize: 22,
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
