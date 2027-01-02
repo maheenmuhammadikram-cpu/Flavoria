@@ -6,7 +6,17 @@
 
     <!-- Camera permission -->
     <uses-permission android:name="android.permission.CAMERA"/>
+    
+    <!-- Gallery / Photos permissions -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
 
+<!-- Android 14+ selected photos access -->
+<uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+
+<!-- Older Android versions -->
+<uses-permission
+    android:name="android.permission.READ_EXTERNAL_STORAGE"
+    android:maxSdkVersion="32"/>
     <!-- Location permissions -->
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
