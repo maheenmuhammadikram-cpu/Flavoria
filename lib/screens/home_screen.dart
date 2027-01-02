@@ -8,6 +8,7 @@ import '../favorites_manager.dart';
 import 'cart_screen.dart';
 import 'api_demo_screen.dart';
 import 'permission_demo_screen.dart';
+import 'token_demo_screen.dart';
 
 const Color burgundy = Color(0xFF651D32);
 const Color gold = Color(0xFFD6A65D);
@@ -401,6 +402,27 @@ class _HomeScreenState extends State<HomeScreen> {
                       'Fresh flavors, unforgettable experiences.',
                       style: TextStyle(fontSize: 14, color: cocoa),
                     ),
+
+const SizedBox(height: 12),
+
+OutlinedButton.icon(
+  onPressed: () {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => const TokenDemoScreen(),
+      ),
+    );
+  },
+  icon: const Icon(Icons.lock_outline),
+  label: const Text('SECURE TOKEN STORAGE'),
+  style: OutlinedButton.styleFrom(
+    foregroundColor: burgundy,
+    side: const BorderSide(color: gold),
+  ),
+),
+
+const SizedBox(height: 12),
 
                     const SizedBox(height: 25),
 
